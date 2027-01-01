@@ -1,6 +1,6 @@
 {
  "version": 1,
- "builtAt": "2027-01-01 23:42",
+ "builtAt": "2027-01-02 05:45",
  "sample": false,
  "items": [
   {
@@ -16,6 +16,21 @@
    "category": "외식",
    "url": "https://news.coupang.com/archives/69732/",
    "checkedAt": "2027-01-01 23:30",
+   "ad": false
+  },
+  {
+   "id": "dflpa3718nt6iv",
+   "brand": "요거트월드",
+   "title": "요월데이 새해 한정 메뉴 2종 50% 할인",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "endTime": null,
+   "endNote": null,
+   "code": "",
+   "condition": "행사 매장, 매장 내점과 포장, 영수증당 최대 2개",
+   "category": "외식",
+   "url": "https://yogurtworld.co.kr/bbs/content.php?co_id=community",
+   "checkedAt": "2027-01-02 04:52",
    "ad": false
   },
   {
